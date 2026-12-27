@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: testwebapi-container
-          image: testimage:v3
+          image: testimage:v4
           imagePullPolicy: IfNotPresent
 
           ports:
